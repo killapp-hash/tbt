@@ -1,0 +1,6 @@
+{
+  "name": "the bear tutoring",
+  "description": "the bear tutoring — Overview, Maths, English, Social Studies, and Science.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
